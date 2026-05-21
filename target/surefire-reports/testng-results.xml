@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-21T14:54:00 IST" name="Capstone Suite" finished-at="2026-05-21T14:54:43 IST" duration-ms="42756">
+    <groups>
+    </groups>
+    <test started-at="2026-05-21T14:54:00 IST" name="Functional Tests" finished-at="2026-05-21T14:54:43 IST" duration-ms="42756">
+      <class name="testcases.NavigationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.NavigationTest@683dbc2c]" started-at="2026-05-21T14:54:36 IST" name="setup" finished-at="2026-05-21T14:54:40 IST" duration-ms="4030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNavigation()[pri:0, instance:testcases.NavigationTest@683dbc2c]" started-at="2026-05-21T14:54:40 IST" name="verifyNavigation" finished-at="2026-05-21T14:54:40 IST" duration-ms="568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.NavigationTest@683dbc2c]" started-at="2026-05-21T14:54:40 IST" name="tearDown" finished-at="2026-05-21T14:54:43 IST" duration-ms="2502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.NavigationTest -->
+      <class name="testcases.SearchProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.SearchProductTest@13b6aecc]" started-at="2026-05-21T14:54:00 IST" name="setup" finished-at="2026-05-21T14:54:08 IST" duration-ms="8253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySearchProduct()[pri:0, instance:testcases.SearchProductTest@13b6aecc]" started-at="2026-05-21T14:54:08 IST" name="verifySearchProduct" finished-at="2026-05-21T14:54:09 IST" duration-ms="462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchProduct -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.SearchProductTest@13b6aecc]" started-at="2026-05-21T14:54:09 IST" name="tearDown" finished-at="2026-05-21T14:54:09 IST" duration-ms="505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.SearchProductTest -->
+      <class name="testcases.MultipleProductsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.MultipleProductsTest@6e509ffa]" started-at="2026-05-21T14:54:15 IST" name="setup" finished-at="2026-05-21T14:54:24 IST" duration-ms="8710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyMultipleProducts()[pri:0, instance:testcases.MultipleProductsTest@6e509ffa]" started-at="2026-05-21T14:54:24 IST" name="verifyMultipleProducts" finished-at="2026-05-21T14:54:25 IST" duration-ms="1861" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMultipleProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.MultipleProductsTest@6e509ffa]" started-at="2026-05-21T14:54:25 IST" name="tearDown" finished-at="2026-05-21T14:54:26 IST" duration-ms="414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.MultipleProductsTest -->
+      <class name="testcases.AddToCartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.AddToCartTest@d21a74c]" started-at="2026-05-21T14:54:09 IST" name="setup" finished-at="2026-05-21T14:54:14 IST" duration-ms="4462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddToCart()[pri:0, instance:testcases.AddToCartTest@d21a74c]" started-at="2026-05-21T14:54:14 IST" name="verifyAddToCart" finished-at="2026-05-21T14:54:14 IST" duration-ms="771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.AddToCartTest@d21a74c]" started-at="2026-05-21T14:54:14 IST" name="tearDown" finished-at="2026-05-21T14:54:15 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.AddToCartTest -->
+      <class name="testcases.PlaceOrderTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.PlaceOrderTest@2898ac89]" started-at="2026-05-21T14:54:26 IST" name="setup" finished-at="2026-05-21T14:54:30 IST" duration-ms="4099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPlaceOrder()[pri:0, instance:testcases.PlaceOrderTest@2898ac89]" started-at="2026-05-21T14:54:30 IST" name="verifyPlaceOrder" finished-at="2026-05-21T14:54:35 IST" duration-ms="5314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPlaceOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.PlaceOrderTest@2898ac89]" started-at="2026-05-21T14:54:35 IST" name="tearDown" finished-at="2026-05-21T14:54:36 IST" duration-ms="389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.PlaceOrderTest -->
+    </test> <!-- Functional Tests -->
+  </suite> <!-- Capstone Suite -->
+</testng-results>

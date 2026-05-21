@@ -1,0 +1,5 @@
+testcases\AddToCartTest.class
+testcases\SearchProductTest.class
+testcases\NavigationTest.class
+testcases\PlaceOrderTest.class
+testcases\MultipleProductsTest.class

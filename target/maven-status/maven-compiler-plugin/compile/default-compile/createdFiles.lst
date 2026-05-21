@@ -1,0 +1,6 @@
+pages\CheckOutPage.class
+pages\ProductsPage.class
+utils\UIActions.class
+utils\DriverFactory.class
+pages\CartPage.class
+utils\WaitUtils.class
